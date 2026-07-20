@@ -1,0 +1,27 @@
+# Build artifacts
+/logsift
+/logsift.exe
+*.exe
+*.test
+*.out
+
+# GoReleaser
+/dist/
+
+# Coverage
+coverage.out
+coverage.html
+*.cover
+
+# Go workspace files
+go.work
+go.work.sum
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS cruft
+.DS_Store
+Thumbs.db

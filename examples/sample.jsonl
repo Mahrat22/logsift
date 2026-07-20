@@ -1,0 +1,21 @@
+{"timestamp":"2024-03-15T09:00:00Z","level":"info","service":"api","message":"server started on port 8080"}
+{"timestamp":"2024-03-15T09:00:01Z","level":"info","service":"api","message":"connected to database"}
+{"timestamp":"2024-03-15T09:00:12Z","level":"info","service":"api","request_id":"a1b2c3d4","message":"GET /api/users completed","duration_ms":42}
+{"timestamp":"2024-03-15T09:00:20Z","level":"info","service":"api","request_id":"a1b2c3d5","message":"GET /api/orders completed","duration_ms":37}
+{"timestamp":"2024-03-15T09:00:33Z","level":"warn","service":"api","message":"connection pool at 80% capacity (40/50)"}
+{"timestamp":"2024-03-15T09:00:47Z","level":"error","service":"api","request_id":"a1b2c3d6","message":"GET /api/users failed: timeout after 5000ms"}
+{"timestamp":"2024-03-15T09:01:02Z","level":"info","service":"api","request_id":"a1b2c3d7","message":"POST /api/orders completed","duration_ms":118}
+{"timestamp":"2024-03-15T09:01:15Z","level":"error","service":"payments","request_id":"a1b2c3d8","message":"POST /api/payments failed: timeout after 5000ms"}
+{"timestamp":"2024-03-15T09:01:29Z","level":"info","service":"api","request_id":"a1b2c3d9","message":"GET /api/users completed","duration_ms":51}
+{"timestamp":"2024-03-15T09:01:44Z","level":"debug","service":"api","message":"cache warmed for key product_catalog"}
+{"timestamp":"2024-03-15T09:02:01Z","level":"error","service":"api","request_id":"a1b2c3e0","message":"GET /api/orders failed: timeout after 5000ms"}
+{"timestamp":"2024-03-15T09:02:18Z","level":"warn","service":"database","message":"slow query detected: SELECT * FROM orders took 812ms"}
+this line is not valid json and should degrade gracefully
+{"timestamp":"2024-03-15T09:02:35Z","level":"error","service":"api","request_id":"a1b2c3e1","message":"GET /api/users failed: connection refused"}
+{"timestamp":"2024-03-15T09:02:50Z","level":"info","service":"api","request_id":"a1b2c3e2","message":"POST /api/orders completed","duration_ms":96}
+{"timestamp":"2024-03-15T09:03:07Z","level":"error","service":"api","request_id":"a1b2c3e3","message":"GET /api/users failed: connection refused"}
+{"timestamp":"2024-03-15T09:03:24Z","level":"warn","service":"api","message":"connection pool at 92% capacity (46/50)"}
+{"timestamp":"2024-03-15T09:03:41Z","level":"error","service":"payments","request_id":"a1b2c3e4","message":"POST /api/payments failed: timeout after 5000ms"}
+{"timestamp":"2024-03-15T09:03:58Z","level":"info","service":"api","request_id":"a1b2c3e5","message":"GET /api/orders completed","duration_ms":41}
+{"timestamp":"2024-03-15T09:04:15Z","level":"fatal","service":"database","message":"connection pool exhausted, shutting down"}
+{"timestamp":"2024-03-15T09:04:16Z","level":"info","service":"api","message":"server stopped"}

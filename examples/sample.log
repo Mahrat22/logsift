@@ -1,0 +1,29 @@
+2024-03-15T09:00:01Z [INFO] server started on port 8080
+2024-03-15T09:00:01Z [INFO] connected to database at db.internal:5432
+2024-03-15T09:00:02Z [DEBUG] loaded configuration from /etc/app/config.yaml
+2024-03-15T09:00:15Z [INFO] request 1001 GET /api/users completed in 42ms
+2024-03-15T09:00:18Z [INFO] request 1002 GET /api/orders completed in 37ms
+2024-03-15T09:00:24Z [WARN] connection pool at 80% capacity (40/50)
+2024-03-15T09:00:31Z [INFO] request 1003 POST /api/orders completed in 118ms
+2024-03-15T09:00:45Z [ERROR] request 1004 GET /api/users failed: timeout after 5000ms
+2024-03-15T09:00:52Z [INFO] request 1005 GET /api/orders completed in 29ms
+2024-03-15T09:01:03Z [WARN] connection pool at 88% capacity (44/50)
+2024-03-15T09:01:10Z [ERROR] request 1006 POST /api/payments failed: timeout after 5000ms
+2024-03-15T09:01:22Z [INFO] request 1007 GET /api/users completed in 51ms
+2024-03-15T09:01:30Z [INFO] cache warmed for key "product_catalog"
+2024-03-15T09:01:47Z [ERROR] request 1008 GET /api/orders failed: timeout after 5000ms
+2024-03-15T09:02:05Z [INFO] request 1009 GET /api/users completed in 45ms
+2024-03-15T09:02:19Z [DEBUG] garbage collection completed in 12ms, freed 4MB
+2024-03-15T09:02:33Z [WARN] slow query detected: SELECT * FROM orders took 812ms
+2024-03-15T09:02:41Z [ERROR] request 1010 GET /api/users failed: connection refused
+2024-03-15T09:02:58Z [INFO] request 1011 POST /api/orders completed in 96ms
+2024-03-15T09:03:12Z [INFO] request 1012 GET /api/orders completed in 33ms
+2024-03-15T09:03:29Z [ERROR] request 1013 GET /api/users failed: connection refused
+2024-03-15T09:03:44Z [WARN] connection pool at 92% capacity (46/50)
+worker-3 restarting after unhandled panic in job queue processor
+2024-03-15T09:04:02Z [INFO] request 1014 GET /api/users completed in 39ms
+2024-03-15T09:04:19Z [ERROR] request 1015 POST /api/payments failed: timeout after 5000ms
+2024-03-15T09:04:37Z [INFO] request 1016 GET /api/orders completed in 41ms
+2024-03-15T09:04:50Z [INFO] cache warmed for key "user_sessions"
+2024-03-15T09:05:03Z [FATAL] database connection pool exhausted, shutting down
+2024-03-15T09:05:04Z [INFO] server stopped
